@@ -1,0 +1,37 @@
+How to Run This Project (Debately)
+
+1. Install Requirements
+
+Make sure you have Node.js and npm installed.
+Download Node.js (includes npm by default).
+
+2. Run the Backend
+
+Open a terminal, navigate to the project folder, and run: 
+cd server
+npm install
+npm start
+
+(Note: Use npm run dev if you have nodemon configured).
+This starts the backend server (usually on http://localhost:5000)
+
+3. Run the Frontend
+
+Open a new terminal and run:
+cd client
+npm install
+npm start
+
+4. Database & Environment Variables
+
+If you want to use your own MongoDB database:
+Create a free-tier cluster on MongoDB Atlas.
+Copy your connection string.
+
+In your server/.env file, add:
+MONGO_URI=your_connection_string_here
+JWT_SECRET=your_secret_key_here
+
+Restart the backend server after editing the .env file.
+
+													

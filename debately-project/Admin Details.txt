@@ -1,0 +1,3 @@
+Admin Details: 
+Email Address - admin@gmail.com
+Password - admin123
